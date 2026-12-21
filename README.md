@@ -2,7 +2,7 @@
 
 CS undergrad at NIT Rourkela (B.Tech, 2024–2028). I build full-stack web apps with machine learning inside them: React and Node or Flask on the front, PyTorch and scikit-learn underneath. I also like checking whether a model's results are real. When a number looks too good, I go and find out why.
 
-- **Now:** adding retrieval-augmented generation to NewsChecker
+- **Now:** just shipped [AI Clinic v2](https://github.com/Shoaib1M/AI-Clinic-v2), an adaptive intake agent ([live demo](https://ai-clinic-v2.onrender.com))
 - **Previously:** IT Infrastructure & Automation Intern at Endress+Hauser, Mumbai (May–Jun 2026)
 - **Certification:** IBM AI Engineering Professional Certificate
 - **Looking for:** software engineering and ML internships
@@ -21,6 +21,9 @@ CS undergrad at NIT Rourkela (B.Tech, 2024–2028). I build full-stack web apps 
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
 ![PyTorch](https://img.shields.io/badge/PyTorch-EE4C2C?style=flat-square&logo=pytorch&logoColor=white)
 ![scikit-learn](https://img.shields.io/badge/scikit--learn-F7931E?style=flat-square&logo=scikitlearn&logoColor=white)
+![XGBoost](https://img.shields.io/badge/XGBoost-EB5B2D?style=flat-square)
+![ONNX](https://img.shields.io/badge/ONNX-005CED?style=flat-square&logo=onnx&logoColor=white)
+![Google Gemini](https://img.shields.io/badge/Google%20Gemini-8E75B2?style=flat-square&logo=googlegemini&logoColor=white)
 ![Hugging Face](https://img.shields.io/badge/Hugging%20Face-FFD21E?style=flat-square&logo=huggingface&logoColor=black)
 ![Tailwind CSS](https://img.shields.io/badge/Tailwind-06B6D4?style=flat-square&logo=tailwindcss&logoColor=white)
 ![Git](https://img.shields.io/badge/Git-F05032?style=flat-square&logo=git&logoColor=white)
@@ -31,9 +34,9 @@ CS undergrad at NIT Rourkela (B.Tech, 2024–2028). I build full-stack web apps 
 Paste a claim or headline. NewsChecker searches live news, uses a DeBERTa-v3 NLI model to check whether each source supports or contradicts it, and returns an explanation with citations. Switching to the MNLI/FEVER/ANLI checkpoint raised stance accuracy from 0.61 to 0.91 on my test set.
 `React 19` `Express 5` `FastAPI` `PyTorch` `Sentence-Transformers` `MongoDB` `Google OAuth`
 
-**[AI-CLINIC](https://github.com/Shoaib1M/AI-CLINIC)**
-A clinic workflow app. The front desk books visits and records symptoms, and a random forest ranks the three most likely conditions for the doctor to review. The original 97% accuracy turned out to come from a data-loading bug and leaked duplicate rows. After fixing both, I re-evaluated with grouped cross-validation and got 95.7% ± 2.3%.
-`React` `Flask` `MongoDB Atlas` `JWT` `scikit-learn` `ReportLab`
+**[AI Clinic v2](https://github.com/Shoaib1M/AI-Clinic-v2)** · [live demo](https://ai-clinic-v2.onrender.com) · [video](https://github.com/Shoaib1M/AI-Clinic-v2/blob/main/docs/demo/ai-clinic-v2-demo.mp4)
+A clinic app whose patient intake is an AI agent. It asks the most informative next question (expected information gain over a calibrated XGBoost model trained on 1.3M DDXPlus patients), stops when it's confident, and flags emergencies with fixed rules, not the LLM. On 10,000 held-out patients it reaches 98.7% top-1 after 2.7 questions. I compared seven models: the best classifier (an MLP) wasn't the best agent, so XGBoost is served. Gemini writes doctor notes where every claim must cite the patient, and a tool-calling copilot answers questions. It rebuilds [AI-CLINIC v1](https://github.com/Shoaib1M/AI-CLINIC), whose original 97% accuracy turned out to come from a data-loading bug and leaked duplicate rows.
+`FastAPI` `React 19` `TypeScript` `XGBoost` `ONNX Runtime` `PyTorch` `Gemini` `MongoDB Atlas` `Render`
 
 ### Other work
 
