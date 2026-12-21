@@ -16,6 +16,7 @@ CS undergrad at NIT Rourkela (B.Tech, 2024–2028). I build full-stack web apps 
 ![Next.js](https://img.shields.io/badge/Next.js-000000?style=flat-square&logo=nextdotjs&logoColor=white)
 ![Node.js](https://img.shields.io/badge/Node.js-339933?style=flat-square&logo=nodedotjs&logoColor=white)
 ![Express](https://img.shields.io/badge/Express-000000?style=flat-square&logo=express&logoColor=white)
+![Electron](https://img.shields.io/badge/Electron-47848F?style=flat-square&logo=electron&logoColor=white)
 ![Flask](https://img.shields.io/badge/Flask-000000?style=flat-square&logo=flask&logoColor=white)
 ![FastAPI](https://img.shields.io/badge/FastAPI-009688?style=flat-square&logo=fastapi&logoColor=white)
 ![MongoDB](https://img.shields.io/badge/MongoDB-47A248?style=flat-square&logo=mongodb&logoColor=white)
@@ -37,6 +38,10 @@ Paste a claim or headline. NewsChecker searches live news, uses a DeBERTa-v3 NLI
 **[AI Clinic v2](https://github.com/Shoaib1M/AI-Clinic-v2)** · [live demo](https://ai-clinic-v2.onrender.com) · [video](https://github.com/Shoaib1M/AI-Clinic-v2/blob/main/docs/demo/ai-clinic-v2-demo.mp4)
 A clinic app whose patient intake is an AI agent. It asks the most informative next question (expected information gain over a calibrated XGBoost model trained on 1.3M DDXPlus patients), stops when it's confident, and flags emergencies with fixed rules, not the LLM. On 10,000 held-out patients it reaches 98.7% top-1 after 2.7 questions. I compared seven models: the best classifier (an MLP) wasn't the best agent, so XGBoost is served. Gemini writes doctor notes where every claim must cite the patient, and a tool-calling copilot answers questions. It rebuilds [AI-CLINIC v1](https://github.com/Shoaib1M/AI-CLINIC), whose original 97% accuracy turned out to come from a data-loading bug and leaked duplicate rows.
 `FastAPI` `React 19` `TypeScript` `XGBoost` `ONNX Runtime` `PyTorch` `Gemini` `MongoDB Atlas` `Render`
+
+**[StudyHabitat](https://github.com/Shoaib1M/StudyHabitat)** (formerly NightDesk) · [website](https://shoaib1m.github.io/StudyHabitat/) · [download for Windows](https://github.com/Shoaib1M/StudyHabitat/releases/latest)
+A free study app for Windows: a Pomodoro focus timer that logs time per subject, an exam planner that works out how much to study each day, post-it to-dos, notes and research boards, coding contests from five platforms, screen-time tracking, and a pixel pet that is fed by the time you actually study. Everything stays on your laptop. It updates itself from GitHub releases and idles at about 0.1–0.3% of one CPU core.
+`Electron` `JavaScript` `electron-updater` `GitHub Actions` `Google Calendar API` `Spotify API` `Todoist API`
 
 ### Other work
 
